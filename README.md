@@ -83,6 +83,12 @@ Coming soon.
     - Circular Queue Data Structure => [Download](https://drive.google.com/file/d/17Ywig82krcZVpIkWx-odjblByBvv0XJt/view?usp=drive_link)
     - Circular Queue Data Structure with Array in C [Display Code](https://github.com/myreadings1/ECE211_Prog_III_26_27/blob/main/CircularQueue_Array.md)
 
+- Class Lecture10 (Date: Nov 24th, 2026):
+    - Midterm Exam2
+      - Mid_Exam ==> [Download](https://drive.google.com/file/d/1etInD0nJqIbXrfhFuOmlZEAJtZQivGy4/view?usp=drive_link)
+
+
+
   
 
 ### Homework Assignments
@@ -123,7 +129,7 @@ Coming soon.
    - Mid_Exam_SampleB ==> [Download](https://drive.google.com/file/d/1dDcHE-guEvUr9IBS45-sxJxDuFdtKn1q/view?usp=drive_link)
 
 - Midterm2 Exam: Date (Nov 24th, 2026):
-   - Covers all material up to this date.
+   - Mid_Exam2 ==> [Download](https://drive.google.com/file/d/1etInD0nJqIbXrfhFuOmlZEAJtZQivGy4/view?usp=drive_link)
 
 - Lab Midterm: Date (Nov 29th, 2026)
    - Covers all Lab material up to this date.
