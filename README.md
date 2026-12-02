@@ -75,19 +75,27 @@ Coming soon.
     - Lab sheet PDF Slides => [Download](https://drive.google.com/file/d/16MHkzTXK5nk2Yo-lsIZkoxwV-Jeg20ZF/view?usp=drive_link)
    
 - Class Lecture8 (Date: Nov 10th, 2026):
-    - Queue Data Structure => [Download](https://drive.google.com/file/d/1XWsdvau3CaRrx44665KgAbgJFdU1yxwY/view?usp=drive_link)
+    - Queue Data Structure => [PDF](https://drive.google.com/file/d/1XWsdvau3CaRrx44665KgAbgJFdU1yxwY/view?usp=drive_link)
     - Queue Data Structure with Array in C => [Display Code](https://github.com/myreadings1/ECE211_Prog_III_26_27/blob/main/Queue_Array_InC.md)
     - Queue Data Structure with Linked List in C => [Display Code](https://github.com/myreadings1/ECE211_Prog_III_26_27/blob/main/Queue_LinkedList.md)
 
 - Class Lecture9 (Date: Nov 17th, 2026):
-    - Circular Queue Data Structure => [Download](https://drive.google.com/file/d/17Ywig82krcZVpIkWx-odjblByBvv0XJt/view?usp=drive_link)
+    - Circular Queue Data Structure => [PDF](https://drive.google.com/file/d/17Ywig82krcZVpIkWx-odjblByBvv0XJt/view?usp=drive_link)
     - Circular Queue Data Structure with Array in C [Display Code](https://github.com/myreadings1/ECE211_Prog_III_26_27/blob/main/CircularQueue_Array.md)
 
 - Class Lecture10 (Date: Nov 24th, 2026):
     - Midterm Exam2
-      - Mid_Exam ==> [Download](https://drive.google.com/file/d/1etInD0nJqIbXrfhFuOmlZEAJtZQivGy4/view?usp=drive_link)
+      - Mid_Exam ==> [PDF](https://drive.google.com/file/d/1etInD0nJqIbXrfhFuOmlZEAJtZQivGy4/view?usp=drive_link)
+
+- Class Lecture11 (Date: Dec 1st, 2026):
+    - Functions in C  ==> [PDF Slides](https://drive.google.com/file/d/1g4Xr5F3-xpblv-TExlodvsRJ3sYy4gGd/view?usp=drive_link)
+    - Type 1 [Code](https://drive.google.com/file/d/1g4Xr5F3-xpblv-TExlodvsRJ3sYy4gGd/view?usp=drive_link)
+    - Type 2 [Code](https://drive.google.com/file/d/1g4Xr5F3-xpblv-TExlodvsRJ3sYy4gGd/view?usp=drive_link)
+    - Type 3 [Code](https://drive.google.com/file/d/1g4Xr5F3-xpblv-TExlodvsRJ3sYy4gGd/view?usp=drive_link)
+    - Type 4 [Code](https://drive.google.com/file/d/1g4Xr5F3-xpblv-TExlodvsRJ3sYy4gGd/view?usp=drive_link)
 
 
+https://drive.google.com/file/d/1juq7xpwSqTJ6lPt9tc_mSV-0gTCnkPy_/view?usp=drive_link
 
   
 
