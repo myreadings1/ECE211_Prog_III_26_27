@@ -89,10 +89,10 @@ Coming soon.
 
 - Class Lecture11 (Date: Dec 1st, 2026):
     - Functions in C  ==> [PDF Slides](https://drive.google.com/file/d/1g4Xr5F3-xpblv-TExlodvsRJ3sYy4gGd/view?usp=drive_link)
-    - Type 1 [Code](https://drive.google.com/file/d/1g4Xr5F3-xpblv-TExlodvsRJ3sYy4gGd/view?usp=drive_link)
-    - Type 2 [Code](https://drive.google.com/file/d/1g4Xr5F3-xpblv-TExlodvsRJ3sYy4gGd/view?usp=drive_link)
-    - Type 3 [Code](https://drive.google.com/file/d/1g4Xr5F3-xpblv-TExlodvsRJ3sYy4gGd/view?usp=drive_link)
-    - Type 4 [Code](https://drive.google.com/file/d/1g4Xr5F3-xpblv-TExlodvsRJ3sYy4gGd/view?usp=drive_link)
+    - Type 1 [Code](https://github.com/myreadings1/ECE211_Prog_III_26_27/blob/main/Type1.md)
+    - Type 2 [Code](https://github.com/myreadings1/ECE211_Prog_III_26_27/blob/main/Type2.md)
+    - Type 3 [Code](https://github.com/myreadings1/ECE211_Prog_III_26_27/blob/main/Type3.md)
+    - Type 4 [Code](https://github.com/myreadings1/ECE211_Prog_III_26_27/blob/main/Type4.md)
 
 
 https://drive.google.com/file/d/1juq7xpwSqTJ6lPt9tc_mSV-0gTCnkPy_/view?usp=drive_link
