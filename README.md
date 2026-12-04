@@ -79,24 +79,24 @@ Coming soon.
     - Queue Data Structure with Array in C => [Display Code](https://github.com/myreadings1/ECE211_Prog_III_26_27/blob/main/Queue_Array_InC.md)
     - Queue Data Structure with Linked List in C => [Display Code](https://github.com/myreadings1/ECE211_Prog_III_26_27/blob/main/Queue_LinkedList.md)
 
+- Lab9  (Date: Nov 15th, 2026):
+    - Lab sheet => [PDF](https://drive.google.com/drive/folders/1cmc-ANhW9ClD6cg7iA-9bmaqETRzf7X9)
+
+
 - Class Lecture9 (Date: Nov 17th, 2026):
     - Circular Queue Data Structure => [PDF](https://drive.google.com/file/d/17Ywig82krcZVpIkWx-odjblByBvv0XJt/view?usp=drive_link)
     - Circular Queue Data Structure with Array in C [Display Code](https://github.com/myreadings1/ECE211_Prog_III_26_27/blob/main/CircularQueue_Array.md)
 
-- Lab9  (Date: Nov 22nd, 2026):
+- Lab10  (Date: Nov 22nd, 2026):
     - Lab sheet => [PDF](https://drive.google.com/file/d/1ICLVQi_HYdNVMA4XwEUdhWD7MsiuwjNm/view?usp=drive_link)
-
 
 
 - Class Lecture10 (Date: Nov 24th, 2026):
     - Midterm Exam2
       - Mid_Exam ==> [PDF](https://drive.google.com/file/d/1etInD0nJqIbXrfhFuOmlZEAJtZQivGy4/view?usp=drive_link)
 
-- Lab10  (Date: Nov 29th, 2026):
+- Lab11  (Date: Nov 29th, 2026):
     - Lab Mid-tearm exam => [PDF](https://drive.google.com/file/d/1blOCoZkn9v4ROoZahsov_yfHjTiuKOI4/view?usp=drive_link)
-
-
-
 
 
 - Class Lecture11 (Date: Dec 1st, 2026):
@@ -107,6 +107,8 @@ Coming soon.
       - Type 4 [Code](https://github.com/myreadings1/ECE211_Prog_III_26_27/blob/main/Type4.md)
 
 
+- Lab12  (Date: Dec 6th, 2026):
+    - Lab sheet coming soon  => [PDF]
 
   
 
