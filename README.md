@@ -108,7 +108,7 @@ Coming soon.
 
 
 - Lab12  (Date: Dec 6th, 2026):
-    - Lab sheet coming soon  => [PDF]
+    - Lab  => [PDF](https://drive.google.com/file/d/1ATPuo_WlKsuaAxNvex4Z6Xi2p4ENANQL/view?usp=drive_link)
 
   
 
