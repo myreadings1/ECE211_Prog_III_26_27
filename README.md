@@ -59,7 +59,7 @@ Coming soon.
     - Lab sheet PDF Slides => [Download](https://drive.google.com/file/d/1O1RhOBSe8jFXaDGrgNc-y2e5fVaWcqrZ/view?usp=drive_link)
    
 - Class Lecture6 (Date: Oct 27th, 2026):
-    - Midterm Exam
+    - Midterm1 Exam
       - Mid_Exam_SampleA ==> [Download](https://drive.google.com/file/d/1GjsJJOF_xwEvFjLzdlppTtDqR1_zCQcH/view?usp=drive_link)
       - Mid_Exam_SampleB ==> [Download](https://drive.google.com/file/d/1dDcHE-guEvUr9IBS45-sxJxDuFdtKn1q/view?usp=drive_link)
 
@@ -96,7 +96,7 @@ Coming soon.
       - Mid_Exam ==> [PDF](https://drive.google.com/file/d/1etInD0nJqIbXrfhFuOmlZEAJtZQivGy4/view?usp=drive_link)
 
 - Lab11  (Date: Nov 29th, 2026):
-    - Lab Mid-tearm exam => [PDF](https://drive.google.com/file/d/1blOCoZkn9v4ROoZahsov_yfHjTiuKOI4/view?usp=drive_link)
+    - Lab Midterm2 exam => [PDF](https://drive.google.com/file/d/1blOCoZkn9v4ROoZahsov_yfHjTiuKOI4/view?usp=drive_link)
 
 
 - Class Lecture11 (Date: Dec 1st, 2026):
@@ -110,7 +110,10 @@ Coming soon.
 - Lab12  (Date: Dec 6th, 2026):
     - Lab  => [PDF](https://drive.google.com/file/d/1ATPuo_WlKsuaAxNvex4Z6Xi2p4ENANQL/view?usp=drive_link)
 
-  
+- Class Lecture12 (Date: Dec 8th, 2026):
+   - - Midterm3 Exam
+      - Mid_Exam_SampleBX ==> [Download](https://drive.google.com/file/d/1fmYtgajPTM6HzJFX1M1nmeVp7zdIb1FC/view?usp=drive_link)
+
 
 ### Homework Assignments
 - General homework submission policy (for ALL homework assignments):
