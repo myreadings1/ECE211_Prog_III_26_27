@@ -114,6 +114,9 @@ Coming soon.
    - - Midterm3 Exam
       - Mid_Exam_SampleBX ==> [Download](https://drive.google.com/file/d/1fmYtgajPTM6HzJFX1M1nmeVp7zdIb1FC/view?usp=drive_link)
 
+- Lab13  (Date: Dec 13th, 2026):
+    - Lab Midterm2 Exam => [PDF](https://drive.google.com/file/d/1PoA9RZaWsKUaXHLYYFEvweW3sFSVZYv5/view?usp=drive_link)
+
 
 ### Homework Assignments
 - General homework submission policy (for ALL homework assignments):
