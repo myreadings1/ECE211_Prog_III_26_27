@@ -161,7 +161,7 @@ Coming soon.
 - Lab Midterm: Date (Nov 29th, 2026)
    - Covers all Lab material up to this date.
 
-- Lab Final Exam: Date (Dec 24th, 2026)
+- Lab Final Exam: Date (Dec 23th, 2026)
    - Final Exam  ==> [Download PDF](https://drive.google.com/file/d/1OPkW3FiNefqoq2vWAe-l6VCJXD-WVSy6/view?usp=drive_link)
 
 ### Mini Project
